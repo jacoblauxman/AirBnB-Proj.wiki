@@ -9,7 +9,7 @@ Schema of the SQlite database
 API routes used to interact with database
 
 
-## [Redux Store Shape](wiki/Redux-State)
+## [Redux State (Shape)](wiki/Redux-State-(Shape))
 
 
-## [Features](wiki/Features)
+## [Features](wiki/Feature-List)
