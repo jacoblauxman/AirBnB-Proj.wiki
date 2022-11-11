@@ -1,7 +1,7 @@
 # Welcome to the AirBnB-Proj wiki!
 
 
-## Database Schema
+## [Database Schema](wiki/Database_Schema)
 Schema of the SQlite database
 
 
