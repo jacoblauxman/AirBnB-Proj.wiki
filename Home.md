@@ -1,15 +1,15 @@
 # Welcome to the AirBnB-Proj wiki!
 
 
-## [Database Schema](wiki/Database_Schema)
+## [Database Schema](wiki/Database-Schema)
 Schema of the SQlite database
 
 
-## API Documentation
+## [API Documentation](wiki/API-Docs)
 API routes used to interact with database
 
 
-## Redux Store Shape
+## [Redux Store Shape](wiki/Redux-State)
 
 
-## Features
+## [Features](wiki/Features)
