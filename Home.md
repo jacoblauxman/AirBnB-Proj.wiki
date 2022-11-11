@@ -1,4 +1,5 @@
-# Welcome to the AirBnB-Proj wiki!
+# Welcome to the 'daAirBuh-N-Buh' (AirBnB-Proj) wiki!
+Below are some useful points of reference in regards to the project
 
 
 ## [Database Schema](wiki/Database-Schema)
