@@ -5,10 +5,10 @@
 {
   session: {
     user: {}
-    }
+    },
   spots: {
     spotImages: {}
-    }
+    },
   reviews: {
     reviewImages: {}
     }
