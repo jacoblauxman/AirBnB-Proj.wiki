@@ -1,0 +1,2 @@
+# Redux State
+## (Shape)
