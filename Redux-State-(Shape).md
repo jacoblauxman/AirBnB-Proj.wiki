@@ -7,10 +7,11 @@
     user: {}
     },
   spots: {
-    spotImages: {}
+    oneSpot: {}
+
     },
   reviews: {
-    reviewImages: {}
+    oneSpot: {}
     }
 }
 ```
